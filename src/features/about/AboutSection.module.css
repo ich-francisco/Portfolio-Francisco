@@ -1,0 +1,148 @@
+.section {
+  padding-block: var(--space-12);
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+}
+
+.leftColumn {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.card {
+  background: linear-gradient(
+    180deg,
+    rgba(24, 18, 34, 0.72) 0%,
+    rgba(15, 12, 20, 0.92) 100%
+  );
+  border: 1px solid var(--color-primary-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-card);
+  transition: border-color var(--transition-base);
+}
+
+.card:hover {
+  border-color: var(--color-primary-border-strong);
+}
+
+.cardTitle {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-4);
+}
+
+.bioText {
+  font-size: 0.95rem;
+  line-height: 1.72;
+  color: var(--color-text-secondary);
+}
+
+.educationList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.educationItem {
+  position: relative;
+  padding-left: var(--space-4);
+  border-left: 2px solid var(--color-primary);
+}
+
+.degree {
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  line-height: 1.35;
+}
+
+.institution {
+  margin-top: var(--space-1);
+  font-size: 0.88rem;
+  color: var(--color-text-secondary);
+}
+
+.period {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.techCard {
+  display: flex;
+  flex-direction: column;
+}
+
+.techGroups {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.techGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.categoryTitle {
+  font-family: var(--font-display);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.techList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+@media (min-width: 640px) {
+  .section {
+    padding-block: var(--space-16);
+  }
+
+  .card {
+    padding: var(--space-8);
+  }
+
+  .cardTitle {
+    font-size: 1rem;
+  }
+
+  .bioText {
+    font-size: 0.98rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section {
+    padding-block: var(--space-20);
+  }
+
+  .layout {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    gap: var(--space-6);
+    align-items: stretch;
+  }
+
+  .leftColumn {
+    gap: var(--space-6);
+  }
+
+  .leftColumn > .card:first-child {
+    flex: 1;
+  }
+}

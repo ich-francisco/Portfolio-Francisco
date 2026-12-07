@@ -1,0 +1,42 @@
+.frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: linear-gradient(
+    135deg,
+    #6e1ab0 0%,
+    var(--color-primary) 55%,
+    #36005c 100%
+  );
+  border: 1px solid rgba(183, 114, 240, 0.34);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-2);
+}
+
+.artwork {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform var(--transition-base);
+}
+
+.svg {
+  width: 100%;
+  height: 100%;
+}
+
+.imageFrame {
+  padding: 0;
+  background: #f4f5fa;
+}
+
+.image {
+  object-fit: contain;
+  transition: transform var(--transition-base);
+}
